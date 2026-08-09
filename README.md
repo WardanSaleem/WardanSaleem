@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 👋 Hi, I'm Wardan Saleem<br><br>💻 Frontend Developer | React.js Enthusiast<br><br>🔭 I’m currently working on<br>Building responsive and modern web applications using React.js and Tailwind CSS.<br><br>👯 I’m looking to collaborate on<br>React.js projects, open-source applications, and frontend development projects.<br><br>🌱 I’m currently learning<br>Advanced React, JavaScript, APIs, and modern frontend architecture.<br><br>💬 Ask me about<br>React.js • JavaScript • JSX • Tailwind CSS • React Hooks • UI Development<br><br><br><br>---<br><br>### 🛠️ Tech Stack<br><br>JavaScript | React.js | HTML | CSS | Tailwind CSS | Git | GitHub<br><br>### 🚀 Current Goal<br><br>Becoming a professional frontend developer and building real-world applications.
+# 👋 Hi, I'm Wardan Saleem<br><br>💻 Frontend Developer | React.js Enthusiast<br><br>🔭 I’m currently working on<br>Building responsive and modern web applications using React.js and Tailwind CSS.<br><br>👯 I’m looking to collaborate on<br>React.js projects, open-source applications, and frontend development projects.<br><br>🌱 I’m currently learning<br>Advanced React, JavaScript, APIs, and modern frontend architecture.<br><br>💬 Ask me about<br>React.js • JavaScript • JSX • Tailwind CSS • React Hooks • UI Development<br><br><br><br>---<br><br>
 
 
 ## 🌐 Socials:
